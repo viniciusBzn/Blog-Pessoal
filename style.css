@@ -1,0 +1,694 @@
+@font-face {
+    font-family: 'Lexend';
+    src: url('Lexend-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+/* === CORES E CONFIGURAÇÕES DAS SEÇÕES === */
+
+/* == SEÇÃO CLARA == */
+
+.secao-clara {
+    background-color: #F1EBDD;
+    color: #344B3A;
+    padding: 60px 12%;
+    text-align: justify;
+}
+
+.secao-clara h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.secao-clara h3 {
+    text-align: center;
+    color: #344B3A;
+}
+
+/* == SEÇÃO ESCURA == */
+
+.secao-escura {
+    background-color: #17251F;
+    color: #F1EBDD;
+    padding: 75px 12.5%;
+    text-align: justify;
+}
+
+.secao-escura h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 0;
+}
+
+.secao-escura h3 {
+    text-align: center;
+    color: #D6C99A;
+    margin-bottom: 35px;
+}
+
+.secao-escura ul {
+    color: #F1EBDD;
+}
+
+.secao-escura ol {
+    color: #F1EBDD;
+}
+
+/* === CABEÇALHO */
+
+header {
+    background-color: #17251F;
+    margin: 0;
+    border: none;
+    height: 110px;
+    animation: mudarcor 3s infinite;
+}
+@keyframes mudarcor {
+    0%{background-color: #17251F;}
+    25%{background-color: #2b3d2c;}
+    50%{background-color: #344B3A;}
+    100%{background-color: #17251F}
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    padding: 0 40px;
+}
+
+body {
+    background-color: #D6C99A;
+    font-family: 'Lexend', sans-serif;
+    margin: 0;
+}
+
+/* === MENU === */
+
+.logo,
+.menu-links,
+.redes-sociais {
+    width: 33.33%;
+}
+
+.logo img {
+    width: 250px;
+    height: auto;
+    transition: 1s;
+    opacity: 1;
+}
+
+.logo img:hover {
+    opacity: 0.5;
+}
+
+.menu-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-links a {
+    color: #F1EBDD;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 12px;
+}
+
+.menu-links a:hover {
+    color: #D6C99A;
+}
+
+.menu-links a.active {
+    color: #D6C99A;
+    border-bottom: 2px solid #A6A078;
+}
+
+.redes-sociais {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+}
+
+.redes-sociais img {
+    width: 28px;
+    height: 28px;
+}
+
+.caixa-transform {
+    transition: 0.5s;
+}
+
+.caixa-transform:hover {
+    transform: rotate(-20deg) translate(-10px);
+}
+
+header { 
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+/* === HERO ===*/
+
+.hero-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.hero-text {
+    width: 55%;
+    text-align: justify;
+}
+
+.hero-image {
+    width: 40%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.heroimg {
+    width: 100%;
+    margin-right: 100px;
+    border: 3px solid #17251F;
+    border-radius: 35px;
+}
+
+.hero-title {
+    font-family: 'Lexend', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 40px;
+    line-height: 1.15;
+    color: #17251F;
+    margin-bottom: 16px;
+    margin-left: 60px;
+    margin-top: 60px;
+    max-width: 700px;
+    text-align: left;
+}
+
+.hero-sub {
+    font-family: 'Lexend', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #344B3A;
+    margin-bottom: 25px;
+    margin-left: 60px;
+    max-width: 700px;
+    text-align: left;
+}
+
+.intro {
+    font-family: 'Lexend', sans-serif;
+    font-size: 16px;
+    text-align: left;
+    margin-left: 60px;
+    max-width: 700px;
+    text-align: justify;
+    color: #344B3A;
+}
+
+.quem-sou {
+    color: #344B34;
+}
+
+/* === PERSONALIDADE === */
+
+.card-title {
+    color: #F1EBDD;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.cards p {
+    color: #F1EBDD;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px;
+    margin: 30px auto 0;
+}
+
+.cards {
+    width: 220px;
+    height: 220px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 14px;
+    text-align: left;
+    overflow: auto;
+    transition: 1s;
+}
+
+.cards:hover {
+    background-color: #65745A;
+    transform: scale(1.05);
+}
+
+
+/* === INTERESSES === */
+
+.interesse-group {
+    display: flex;
+    align-items: center;
+}
+
+.img-interesse img {
+    width: 200px;
+    margin: 25px;
+    border: 2px solid #17251F;
+    border-radius: 5px;
+    transition: 1s;
+}
+
+.img-interesse img:hover {
+    border-radius: 20px;
+}
+
+/* === TÍTULOS === */
+
+
+h3 {
+    text-align: center;
+    color: #17251F;
+    font-weight: 500;
+    font-size: 22px;
+}
+
+h4 {
+    color: #17251F;
+}
+
+/* === TEXTOS === */
+
+
+/* === OUTROS === */
+
+.rodape {
+    background-color: #17251F;
+    color: #F1EBDD;
+    text-align: center;
+    padding: 10px;
+}
+
+ul {
+    color: #344B3A;
+}
+
+ol {
+    color: #344B3A;
+}
+
+form {
+    color: #344B3A;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #17251F;
+}
+
+
+
+/* === SEÇÃO CURRÍCULO === */
+
+.meu-curriculo p {
+    max-width: 1000px;      
+    margin: 0 auto 20px auto;       
+    text-align: justify;        
+    text-align-last: left;      
+    line-height: 1.6;       
+    font-size: 16px;
+    font-weight: 450;
+}
+
+.meu-curriculo h2 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.meu-curriculo h3 {
+    color: #F1EBDD;
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+/* === TRAJETÓRIA DE ESTUDOS === */
+
+.trajetoria {
+    color: #17251F;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.table1 {
+  width: 100%;
+  max-width: 1500px;
+  margin: 30px auto;
+  border-collapse: separate;     
+  border-spacing: 3px;            
+  border: 2px solid #2b3d2c;      
+  background-color: #A6A078;      
+}
+
+.table1 .titulo-tabela1 {
+  background-color: #eae4d7;
+  color: #344B3A;
+  font-weight: 500;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #c5bfb2;
+}
+
+
+.table1 th {
+  background-color: #344B3A;
+  color: #F1EBDD;
+  font-weight: 600;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+
+.table1 td {
+  background-color: #eae4d7;
+  color: #2b3d2c;
+  padding: 18px 20px;
+  text-align: center;
+  border: 1px solid #c5bfb2;
+  font-size: 15px;
+}
+
+
+.table1 td {
+  background-color: #eae4d7;
+  color: #2b3d2c;
+  padding: 18px 20px;
+  text-align: center;
+  border: 1px solid #c5bfb2;
+  font-size: 15px;
+}
+
+/* TABELA 2 */
+
+.table2 {
+  width: 100%;
+  max-width: 1500px;
+  margin: 30px auto;
+  border-collapse: separate;     
+  border-spacing: 3px;            
+  border: 2px solid #F1EBDD;           
+}
+
+.table2 .titulo-tabela2 {
+  background-color: #2b3d2c;
+  color: #F1EBDD;
+  font-weight: 500;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #c5bfb2;
+}
+
+
+.table2 th {
+  background-color: #65745A;
+  color: #F1EBDD;
+  font-weight: 600;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+
+.table2 td {
+  background-color: #2b3d2c;
+  color: #F1EBDD;
+  padding: 18px 20px;
+  text-align: center;
+  border: 2px solid #c5bfb2;
+  font-size: 15px;
+}
+
+/* GERAIS CONTATO */
+
+.geral-contato h2 {
+    color: #17251F;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.geral-contato li {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.geral-contato ul {
+    list-style-type: disc;
+    margin-left: -70px;
+}
+
+.geral-contato a {
+    color: #344B3A;
+}
+
+/* === FORMULÁRIO === */
+
+form {
+    background-color: #24372D;
+    border-radius: 12px;
+    padding: 35px 40px;
+    max-width: 900px;
+    width: 100%;
+    margin: 40px auto;
+    box-sizing: border-box;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+legend h1 {
+    color: #F1EBDD;
+    font-size: 24px;
+}
+
+label {
+    color: #F1EBDD;
+    margin-right: 15px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F1EBDD;
+    color: #17251F;
+    border: 2px solid #344B3A;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 5px;
+}
+
+
+textarea {
+    box-sizing: border-box;
+    background-color: #F1EBDD;
+    color: #17251F;
+    border: 2px solid #344B3A;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 5px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #A6A078;
+    
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #A6A078;
+}
+
+button {
+    background-color: #344B3A;
+    color: #F1EBDD;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 22px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #F1EBDD;
+    color: #344B3A;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.campo label {
+    width: 80px;
+}
+
+.campo input {
+    width: 100%;
+}
+
+.campo-mensagem {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo-mensagem label {
+    margin-bottom: 4px;
+    width: auto;
+}
+
+.campo-mensagem textarea {
+     width: 100%; 
+    height: 120px;
+    margin-top: 0; 
+}
+
+/* === HOBBIES === */
+
+.hobbie-titulo {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    
+}
+
+.hobbie-titulo h3 {
+    color: #F1EBDD;
+}
+
+.hobbie-conteudo h2 {
+    color: #17251F;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.hobbie-conteudo p {
+    text-align: left;
+    margin-left: 200px;
+}
+
+.hobbie-conteudo h3 {
+    color: #344B3A;
+    font-size: 21px;
+    margin-top: 30px;
+    font-weight: 700;
+}
+
+.hobbie-conteudo img {
+    border: 2px solid #A6A078;
+    border-radius: 15px;
+    justify-content: center;
+}
+
+.hobbie-conteudo ul {
+    margin-left: 500px;
+}
+
+.tela-centralizada {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+
+.tela-centralizada img {
+    width: 700px;
+    max-width: 100%;         
+    height: auto;            
+}
+
+.planos-intro h2 {
+    color: #F1EBDD;
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 15px
+}
+
+.planos-intro h3 {
+    color: #F1EBDD;
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.planos-intro p {
+    max-width: 1100px;
+    margin: 0 auto 18px;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.scroll {
+    width: 1500px;
+    height: 200px;
+    border: 2px solid black;
+    background-color: #F1EBDD;
+    color: #344B3A;
+    overflow: scroll;
+    border-radius: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #344B3A transparent;
+    overflow-x: hidden;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.secao-culinaria img {
+    border: 3px solid #A6A078;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.secao-culinaria p,
+ul,
+ol {
+    font-size: 18;
+    margin-left: 250px;
+}
+
+/* ANIMATION */ 
+.animation-title {
+    animation: aumentar 2s;
+}
+@keyframes aumentar{
+    0%{transform: scale(1);}
+    50%{transform: scale(1.25);}
+    100%{transform: scale(1);}
+}
+
+
